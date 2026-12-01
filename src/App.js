@@ -11,7 +11,6 @@ import FueraDePista from './pages/FueraDePista';
 import Calendario from './pages/Calendario';
 import Tienda from './pages/Tienda';
 import Legal from './pages/Legal';
-import Simulador from './pages/Simulador';
 
 function scrollToTop() {
   // scrollTop directo → elude CSS scroll-behavior: smooth
@@ -58,7 +57,6 @@ function PageMeta() {
       '/calendario': lang === 'es' ? 'Calendario' : 'Calendar',
       '/tienda': lang === 'es' ? 'Tienda' : 'Shop',
       '/legal': lang === 'es' ? 'Legal' : 'Legal',
-      '/simulador': lang === 'es' ? 'Simulador' : 'Simulator',
     };
     const name = names[pathname] ?? '';
     document.title = name ? `${name} — ${base}` : base;
@@ -82,7 +80,6 @@ function App() {
           <Route path="/calendario" element={<Calendario />} />
           <Route path="/tienda" element={<Tienda />} />
           <Route path="/legal" element={<Legal />} />
-          <Route path="/simulador" element={<Simulador />} />
         </Routes>
         <Footer />
         <Analytics />
